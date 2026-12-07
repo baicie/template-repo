@@ -9,7 +9,7 @@
       "source": {
         "repository": "https://github.com/satnaing/shadcn-admin.git",
         "ref": "main",
-        "revision": "e16c87f213a5ba5e45964e9b67c792105ec74d26"
+        "revision": "de00d9aecf83d50a2aba9770fdf25c4811b39281"
       }
     },
     {
@@ -20,7 +20,7 @@
       "source": {
         "repository": "https://github.com/satnaing/shadcn-admin.git",
         "ref": "main",
-        "revision": "e16c87f213a5ba5e45964e9b67c792105ec74d26"
+        "revision": "de00d9aecf83d50a2aba9770fdf25c4811b39281"
       },
       "overlay": "overlays/shadcn-admin-ai"
     },
@@ -32,7 +32,7 @@
       "source": {
         "repository": "https://github.com/ixartz/Next-js-Boilerplate.git",
         "ref": "main",
-        "revision": "2ed91c8ca6a89f49059388a690bcecb463ebe64b"
+        "revision": "c950a478bef73b5cab00adaaee7549d8538ee677"
       }
     }
   ]
